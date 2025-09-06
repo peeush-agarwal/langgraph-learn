@@ -5,5 +5,9 @@ This repository contains code and resources for learning and experimenting with 
 ## Setup dev env
 
 1. `uv init --bare`
-1. `uv add python-dotenv ipykernel langgraph langsmith`
+1. `uv add python-dotenv ipykernel langgraph langsmith langchain[google-genai]`
 1. Copy `.env.example` to `.env` and fill in the required environment variables.
+
+## LangGraph tutorials
+
+1. [Basic chatbot](tutorials/01-basic-chatbot.ipynb): Build a basic chatbot.
